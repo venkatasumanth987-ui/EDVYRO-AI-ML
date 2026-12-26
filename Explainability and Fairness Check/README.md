@@ -1,4 +1,4 @@
-# Model Explainability and Fairness
+# Explainability and Fairness Check
 
 ## Project Overview
 

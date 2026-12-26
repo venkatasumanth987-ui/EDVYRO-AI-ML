@@ -7,10 +7,10 @@ AI & Machine Learning Internship portfolio by **Boddapati Venkata Sumanth**. Thi
 | Task | Project | Status |
 |---|---|---|
 | 02 | [Churn Data Exploration and Baseline Model](Churn%20Data%20Exploration%20and%20Baseline%20Model/) | Completed and uploaded |
-| 03 | [Model Comparison and Hyperparameter Tuning](Model%20Comparison%20and%20Hyperparameter%20Tuning/) | Completed and uploaded |
-| 04 | [Model Explainability and Fairness](Model%20Explainability%20and%20Fairness/) | Completed and uploaded |
-| 05 | Deployment and Prediction | Prepared; upload pending |
-| Dashboard | ChurnIQ unified dashboard | Vercel deployment pending |
+| 03 | [Model Comparison and Tuning](Model%20Comparison%20and%20Tuning/) | Completed and uploaded |
+| 04 | [Explainability and Fairness Check](Explainability%20and%20Fairness%20Check/) | Completed and uploaded |
+| 05 | [Deployed Prediction Demo Capstone](Deployed%20Prediction%20Demo%20Capstone/) | Project completed; hosting pending |
+| Dashboard | [ChurnIQ unified dashboard](ChurnIQ/) | Website source ready; Vercel deployment pending |
 
 ## Project Overview
 
@@ -19,6 +19,8 @@ The first project establishes a baseline using exploratory analysis, stratified 
 The second project compares three classifiers across 42 configurations with five-fold stratified cross-validation. Tuned Logistic Regression was selected by mean training CV F1 (0.6073 ± 0.0303); its holdout recall is 69.39% and ROC-AUC is 0.7865. The completed experiment log and fitted pipeline are included. The reused holdout is not a new independent validation cohort.
 
 The third project audits the fitted model using global permutation importance, individual low/borderline/high score explanations, and region- and plan-level recall and false-positive rates. App rating is the top global signal; group disparities and small sample sizes motivate further independent validation. The completed official fairness workbook is included.
+
+The fourth project packages the selected fitted pipeline into a validated prediction application, with a unified browser dashboard and standalone Streamlit implementation. All four project folders are included. A verified deployment link will be added once hosting succeeds; the official pack lists Streamlit Community Cloud, Hugging Face Spaces or Render.
 
 ## Technologies
 
@@ -29,12 +31,16 @@ Python • Pandas • NumPy • Scikit-learn • Matplotlib • Jupyter Notebook
 - [First project: complete documentation](Churn%20Data%20Exploration%20and%20Baseline%20Model/README.md)
 - [Executed notebook](Churn%20Data%20Exploration%20and%20Baseline%20Model/notebooks/02_data_exploration_baseline.ipynb)
 - [Model evaluation](Churn%20Data%20Exploration%20and%20Baseline%20Model/outputs/baseline_metrics.csv)
-- [Second project: complete documentation](Model%20Comparison%20and%20Hyperparameter%20Tuning/README.md)
-- [Model tuning notebook](Model%20Comparison%20and%20Hyperparameter%20Tuning/notebooks/03_model_comparison_tuning.ipynb)
-- [Completed experiment log](Model%20Comparison%20and%20Hyperparameter%20Tuning/outputs/experiment_log_completed.xlsx)
-- [Third project: complete documentation](Model%20Explainability%20and%20Fairness/README.md)
-- [Explainability and fairness notebook](Model%20Explainability%20and%20Fairness/notebooks/04_explainability_fairness.ipynb)
-- [Completed fairness workbook](Model%20Explainability%20and%20Fairness/outputs/fairness_check_completed.xlsx)
+- [Second project: complete documentation](Model%20Comparison%20and%20Tuning/README.md)
+- [Model tuning notebook](Model%20Comparison%20and%20Tuning/notebooks/03_model_comparison_tuning.ipynb)
+- [Completed experiment log](Model%20Comparison%20and%20Tuning/outputs/experiment_log_completed.xlsx)
+- [Third project: complete documentation](Explainability%20and%20Fairness%20Check/README.md)
+- [Explainability and fairness notebook](Explainability%20and%20Fairness%20Check/notebooks/04_explainability_fairness.ipynb)
+- [Completed fairness workbook](Explainability%20and%20Fairness%20Check/outputs/fairness_check_completed.xlsx)
+- [Fourth project: complete documentation](Deployed%20Prediction%20Demo%20Capstone/README.md)
+- [Prediction capstone notebook](Deployed%20Prediction%20Demo%20Capstone/notebooks/05_deployment_capstone.ipynb)
+- [ChurnIQ website source](ChurnIQ/)
+- [Deployment guide](Deployed%20Prediction%20Demo%20Capstone/docs/DEPLOYMENT.md)
 
 ---
 

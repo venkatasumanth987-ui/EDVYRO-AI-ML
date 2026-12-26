@@ -1,0 +1,13 @@
+{
+  "customers": 800,
+  "churned": 245,
+  "churn_rate": 0.30625,
+  "train_size": 640,
+  "test_size": 160,
+  "train_churned": 196,
+  "test_churned": 49,
+  "duplicate_ids": 0,
+  "duplicate_rows": 0,
+  "dataset_sha256": "42fa178d2525dfb5a307002393d842a69f29d72666d448fffc7baa9156edcedb",
+  "seed": 42
+}

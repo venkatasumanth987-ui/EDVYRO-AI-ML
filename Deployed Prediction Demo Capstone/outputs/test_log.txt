@@ -1,0 +1,11 @@
+test_all_original_rows_can_predict (test_pipeline.PipelineTests.test_all_original_rows_can_predict) ... ok
+test_invalid_values (test_pipeline.PipelineTests.test_invalid_values) ... ok
+test_missing_values (test_pipeline.PipelineTests.test_missing_values) ... ok
+test_prediction (test_pipeline.PipelineTests.test_prediction) ... ok
+test_reproducible_metrics (test_pipeline.PipelineTests.test_reproducible_metrics) ... ok
+test_source_and_split (test_pipeline.PipelineTests.test_source_and_split) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.209s
+
+OK

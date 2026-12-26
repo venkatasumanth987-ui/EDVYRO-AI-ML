@@ -1,0 +1,118 @@
+{
+  "numeric": [
+    "monthly_fee_inr",
+    "tenure_months",
+    "books_read_last_30d",
+    "avg_session_min",
+    "support_tickets_90d",
+    "app_rating",
+    "days_since_last_login"
+  ],
+  "categorical": [
+    "region",
+    "plan",
+    "autopay",
+    "discount_used"
+  ],
+  "medians": [
+    249.0,
+    11.0,
+    3.0,
+    18.4,
+    1.0,
+    4.0,
+    6.0
+  ],
+  "means": [
+    229.0,
+    12.20625,
+    3.40625,
+    18.60546875,
+    1.046875,
+    3.6015625,
+    8.19375
+  ],
+  "scales": [
+    92.90452088031023,
+    8.272958112881993,
+    2.331970398075413,
+    8.200361163861835,
+    0.9224574431240717,
+    0.809512234987063,
+    8.068841982434654
+  ],
+  "modes": [
+    "North",
+    "Basic",
+    "yes",
+    "no"
+  ],
+  "categories": [
+    [
+      "East",
+      "North",
+      "South",
+      "West"
+    ],
+    [
+      "Basic",
+      "Premium",
+      "Standard"
+    ],
+    [
+      "no",
+      "yes"
+    ],
+    [
+      "no",
+      "yes"
+    ]
+  ],
+  "coefficients": [
+    -0.06524501649704247,
+    -0.2722984319914204,
+    -0.3785947619614484,
+    -0.021275107151206726,
+    0.08866368310233515,
+    -0.5493919786400963,
+    0.4691234333843777,
+    0.024339567345626565,
+    0.10149941891917122,
+    0.08541354432900626,
+    -0.21172017857726216,
+    -0.052747285033059345,
+    -0.07551288360748291,
+    0.12779252065708419,
+    0.3785490589057575,
+    -0.3790167068892153,
+    -0.05152140985408971,
+    0.05105376187063197
+  ],
+  "intercept": -0.1283888435076054,
+  "labels": {
+    "monthly_fee_inr": "Monthly fee",
+    "tenure_months": "Subscription tenure",
+    "books_read_last_30d": "Books read (30 days)",
+    "avg_session_min": "Average session duration",
+    "support_tickets_90d": "Support tickets (90 days)",
+    "app_rating": "App rating",
+    "days_since_last_login": "Days since last login",
+    "region": "Region",
+    "plan": "Subscription plan",
+    "autopay": "Autopay",
+    "discount_used": "Discount used"
+  },
+  "reference": {
+    "monthly_fee_inr": 249.0,
+    "tenure_months": 11.0,
+    "books_read_last_30d": 3.0,
+    "avg_session_min": 18.4,
+    "support_tickets_90d": 1.0,
+    "app_rating": 4.0,
+    "days_since_last_login": 6.0,
+    "region": "North",
+    "plan": "Basic",
+    "autopay": "yes",
+    "discount_used": "no"
+  }
+}

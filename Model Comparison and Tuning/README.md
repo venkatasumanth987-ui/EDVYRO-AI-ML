@@ -1,4 +1,4 @@
-# Model Comparison and Hyperparameter Tuning
+# Model Comparison and Tuning
 
 ## Project Overview
 
