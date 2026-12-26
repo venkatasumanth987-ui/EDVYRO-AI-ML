@@ -2,11 +2,11 @@
 
 ChurnIQ brings four projects from my **EdVyro AI & Machine Learning internship** into one dashboard. Explore customer churn, model performance, explainability and interactive predictions using the fictional PageLeaf subscription dataset. Browse the [report library](https://churniq-edvyro.vercel.app/#resources) for notebooks, datasets, experiment logs and audit results.
 
-[![Live Demo](./docs/readme/live-demo.svg)](https://churniq-edvyro.vercel.app/)
-[![Data Explorer](./docs/readme/data-explorer.svg)](https://churniq-edvyro.vercel.app/#dataset)
-[![Risk Simulator](./docs/readme/risk-simulator.svg)](https://churniq-edvyro.vercel.app/#predict)
+[![Live Demo](./EdVyro%20Dashboard/readme-assets/live-demo.svg)](https://churniq-edvyro.vercel.app/)
+[![Data Explorer](./EdVyro%20Dashboard/readme-assets/data-explorer.svg)](https://churniq-edvyro.vercel.app/#dataset)
+[![Risk Simulator](./EdVyro%20Dashboard/readme-assets/risk-simulator.svg)](https://churniq-edvyro.vercel.app/#predict)
 
-[![ChurnIQ overview showing 800 customers, 30.6% observed churn, holdout recall and subscription-plan breakdown](./docs/readme/overview.jpg)](https://churniq-edvyro.vercel.app/)
+[![ChurnIQ overview showing 800 customers, 30.6% observed churn, holdout recall and subscription-plan breakdown](./EdVyro%20Dashboard/readme-assets/overview.jpg)](https://churniq-edvyro.vercel.app/)
 
 ## The problem
 
@@ -20,7 +20,7 @@ A subscription business needs more than a list of customers who left. It needs t
 
 **[Model Comparison and Tuning](./Model%20Comparison%20and%20Tuning/)** · Compare Logistic Regression, Decision Tree and Random Forest across **42 hyperparameter configurations** with five-fold stratified cross-validation. Balanced Logistic Regression was selected by mean CV F1 (0.6073 ± 0.0303). Holdout churn recall increased from 51.02% to 69.39%, while accuracy and precision decreased. The selected model's held-out ROC-AUC was 0.7865. [View the experiment log](./Model%20Comparison%20and%20Tuning/outputs/experiment_log_completed.xlsx).
 
-[![Model comparison dashboard with tuning results, cross-validation metrics and selected model results](./docs/readme/model-comparison.jpg)](https://churniq-edvyro.vercel.app/#models)
+[![Model comparison dashboard with tuning results, cross-validation metrics and selected model results](./EdVyro%20Dashboard/readme-assets/model-comparison.jpg)](https://churniq-edvyro.vercel.app/#models)
 
 ### 2. Explain predictions and check group performance
 
@@ -36,7 +36,7 @@ Check recall and false-positive rates across four regions and three plans. The m
 
 **[Deployed Prediction Demo Capstone](./Deployed%20Prediction%20Demo%20Capstone/)** · Package the selected fitted preprocessing and model pipeline, validate customer inputs, and return a churn score, illustrative risk band and the three strongest model reasons. The live simulator uses the exported trained model directly in the browser; its high-score preset returns **95.6%** for a fictional customer. Try the [risk simulator](https://churniq-edvyro.vercel.app/#predict) or inspect the [Streamlit source](./Deployed%20Prediction%20Demo%20Capstone/app.py).
 
-[![Live prediction simulator showing a fictional high-score customer, estimated risk and top model reasons](./docs/readme/risk-simulator.jpg)](https://churniq-edvyro.vercel.app/#predict)
+[![Live prediction simulator showing a fictional high-score customer, estimated risk and top model reasons](./EdVyro%20Dashboard/readme-assets/risk-simulator.jpg)](https://churniq-edvyro.vercel.app/#predict)
 
 ## Languages and tools
 
@@ -57,8 +57,7 @@ EDVYRO-AI-ML/
 ├── Model Comparison and Tuning/                Grid search, evaluation and fitted model
 ├── Explainability and Fairness Check/          Feature importance and group audit
 ├── Deployed Prediction Demo Capstone/          Python app, prediction tests and model
-├── EdVyro Dashboard/                           Unified ChurnIQ website and deployment config
-├── docs/readme/                                Dashboard screenshots and navigation buttons
+├── EdVyro Dashboard/                           Unified website, deployment config and README assets
 └── README.md
 ```
 
