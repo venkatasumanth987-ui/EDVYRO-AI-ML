@@ -38,7 +38,7 @@ The primary objective is to turn the previous exploratory, model comparison and 
 4. **Explainability:** Compare each individual feature with its training reference value; show the three strongest score differences, not causal contributions.
 5. **Interface:** Provide Streamlit and equivalent browser-based prediction, reports, model information, explainability and fairness views.
 6. **Validation:** Test prediction, input errors, missing values, data split and model metrics. Validate exported JavaScript inference against the original Python model.
-7. **Hosting:** Publish the Vercel portfolio dashboard from the separate ChurnIQ directory and retain the complete Streamlit application for the approved internship hosting route if needed.
+7. **Hosting:** Publish the Vercel portfolio dashboard from the separate EdVyro Dashboard directory and retain the complete Streamlit application for the approved internship hosting route if needed.
 
 ## Selected Model Performance
 
@@ -74,7 +74,7 @@ The results are based on the same 160 holdout customers used in the preceding pr
 | `outputs/` | Reused analytical reports, figures and test results |
 | `tests/` | Six Python prediction and reproducibility tests |
 | [Deployment guide](docs/DEPLOYMENT.md) | Local and hosting instructions |
-| [ChurnIQ dashboard](../ChurnIQ/) | Responsive portfolio website, [live on Vercel](https://churniq-edvyro.vercel.app/) |
+| [EdVyro Dashboard (ChurnIQ)](../EdVyro%20Dashboard/) | Responsive portfolio website, [live on Vercel](https://churniq-edvyro.vercel.app/) |
 | `requirements.txt` | Required Python dependencies |
 
 ## Installation & Execution
@@ -92,7 +92,7 @@ The Streamlit interface loads the saved pipeline. To regenerate the analyses and
 
 ## Deployment & Validation
 
-- **Vercel portfolio website:** [ChurnIQ live dashboard](https://churniq-edvyro.vercel.app/) is deployed and the live prediction simulator was tested successfully (high-score preset: 95.6%). Source is in the sibling ChurnIQ folder.
+- **Vercel portfolio website:** [ChurnIQ live dashboard](https://churniq-edvyro.vercel.app/) is deployed and the live prediction simulator was tested successfully (high-score preset: 95.6%). Source is in the sibling EdVyro Dashboard folder.
 - **Official Streamlit submission:** the pack lists Streamlit Community Cloud, Hugging Face Spaces and Render; the complete Streamlit app is included. Confirm whether Vercel-only deployment is accepted by the evaluator.
 - Python prediction tests and numerical browser parity have passed locally. Streamlit is not installed in the current testing runtime, so full Streamlit UI validation and approved-host deployment remain pending.
 

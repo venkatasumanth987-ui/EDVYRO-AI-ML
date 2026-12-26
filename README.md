@@ -2,7 +2,7 @@
 
 AI & Machine Learning Internship portfolio by **Boddapati Venkata Sumanth**. This repository brings together a complete customer churn analysis workflow using the original fictional PageLeaf subscription dataset.
 
-[**Open ChurnIQ Live Dashboard**](https://churniq-edvyro.vercel.app/) · [Website source](ChurnIQ/)
+[**Open ChurnIQ Live Dashboard**](https://churniq-edvyro.vercel.app/) · [Website source](EdVyro%20Dashboard/)
 
 ## Internship Projects
 
@@ -12,7 +12,7 @@ AI & Machine Learning Internship portfolio by **Boddapati Venkata Sumanth**. Thi
 | 03 | [Model Comparison and Tuning](Model%20Comparison%20and%20Tuning/) | Completed and uploaded |
 | 04 | [Explainability and Fairness Check](Explainability%20and%20Fairness%20Check/) | Completed and uploaded |
 | 05 | [Deployed Prediction Demo Capstone](Deployed%20Prediction%20Demo%20Capstone/) | Vercel demo live; official-host validation pending |
-| Dashboard | [ChurnIQ unified dashboard](ChurnIQ/) | [Live on Vercel](https://churniq-edvyro.vercel.app/) |
+| Dashboard | [EdVyro Dashboard (ChurnIQ)](EdVyro%20Dashboard/) | [Live on Vercel](https://churniq-edvyro.vercel.app/) |
 
 ## Project Overview
 
@@ -42,7 +42,7 @@ Python • Pandas • NumPy • Scikit-learn • Matplotlib • Jupyter Notebook
 - [Fourth project: complete documentation](Deployed%20Prediction%20Demo%20Capstone/README.md)
 - [Prediction capstone notebook](Deployed%20Prediction%20Demo%20Capstone/notebooks/05_deployment_capstone.ipynb)
 - [ChurnIQ live dashboard](https://churniq-edvyro.vercel.app/)
-- [ChurnIQ website source](ChurnIQ/)
+- [EdVyro Dashboard website source](EdVyro%20Dashboard/)
 - [Deployment guide](Deployed%20Prediction%20Demo%20Capstone/docs/DEPLOYMENT.md)
 
 ---

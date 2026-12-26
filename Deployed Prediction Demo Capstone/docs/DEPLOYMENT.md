@@ -2,7 +2,7 @@
 
 ## Vercel portfolio dashboard
 
-Import the public GitHub repository EDVYRO-AI-ML in Vercel and choose main. Set Root Directory to ChurnIQ, Other framework preset, blank build/install commands, Output Directory public. The [production dashboard](https://churniq-edvyro.vercel.app/) is deployed. The overview and risk simulator were verified live, including the 95.6% high-score preset. The verified URL is recorded in the root README. For further releases, check all navigation sections, downloads and predictions.
+Import the public GitHub repository EDVYRO-AI-ML in Vercel and choose main. Set Root Directory to EdVyro Dashboard, Other framework preset, blank build/install commands, Output Directory public. The [production dashboard](https://churniq-edvyro.vercel.app/) is deployed. The overview and risk simulator were verified live, including the 95.6% high-score preset. The verified URL is recorded in the root README. For further releases, check all navigation sections, downloads and predictions.
 
 ## Streamlit official-submission route
 

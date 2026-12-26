@@ -1,4 +1,4 @@
-# ChurnIQ — Retention Intelligence
+# EdVyro Dashboard — ChurnIQ
 
 One unified portfolio website for all four EdVyro AI & Machine Learning internship tasks. Built with HTML, CSS and JavaScript; the browser prediction engine implements the fitted selected Logistic Regression model with its exported preprocessing and coefficients.
 
@@ -18,7 +18,7 @@ From this folder, run `python -m http.server 8000 --directory public` and open h
 
 ## Vercel deployment
 
-Import [EDVYRO-AI-ML](https://github.com/venkatasumanth987-ui/EDVYRO-AI-ML), choose branch main and set **Root Directory = ChurnIQ**, framework preset Other, skip the build and set **Output Directory = public**. No environment variables or runtime dependencies are needed. The included vercel.json specifies the static output. The website is deployed on Vercel at [churniq-edvyro.vercel.app](https://churniq-edvyro.vercel.app/). The live dashboard and risk simulator were successfully tested.
+Import [EDVYRO-AI-ML](https://github.com/venkatasumanth987-ui/EDVYRO-AI-ML), choose branch main and set **Root Directory = EdVyro Dashboard**, framework preset Other, skip the build and set **Output Directory = public**. No environment variables or runtime dependencies are needed. The included vercel.json specifies the static output. The website is deployed on Vercel at [churniq-edvyro.vercel.app](https://churniq-edvyro.vercel.app/). The live dashboard and risk simulator were successfully tested.
 
 ## Official Task 05
 
