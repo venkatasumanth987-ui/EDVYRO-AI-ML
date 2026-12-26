@@ -1,0 +1,302 @@
+[
+  {
+    "case": "Low score",
+    "customer_id": "PL0385",
+    "actual_churn": 0,
+    "risk": 0.03965925057760503,
+    "prediction": 0,
+    "action": "Continue normal service; offer reading recommendations without unnecessary outreach.",
+    "features": {
+      "monthly_fee_inr": 399,
+      "tenure_months": 21,
+      "books_read_last_30d": 9,
+      "avg_session_min": 30.1,
+      "support_tickets_90d": 0,
+      "app_rating": 5.0,
+      "days_since_last_login": 2,
+      "region": "North",
+      "plan": "Premium",
+      "autopay": "yes",
+      "discount_used": "yes"
+    },
+    "effects": [
+      {
+        "feature": "books_read_last_30d",
+        "label": "Books read (30 days)",
+        "actual": 9,
+        "reference": 3.0,
+        "delta": -0.05894184085594332
+      },
+      {
+        "feature": "app_rating",
+        "label": "App rating",
+        "actual": 5.0,
+        "reference": 4.0,
+        "delta": -0.035619561468627874
+      },
+      {
+        "feature": "tenure_months",
+        "label": "Subscription tenure",
+        "actual": 21,
+        "reference": 11.0,
+        "delta": -0.014619185386663285
+      },
+      {
+        "feature": "days_since_last_login",
+        "label": "Days since last login",
+        "actual": 2,
+        "reference": 6.0,
+        "delta": -0.009869553054963287
+      },
+      {
+        "feature": "monthly_fee_inr",
+        "label": "Monthly fee",
+        "actual": 399,
+        "reference": 249.0,
+        "delta": -0.004212480860447031
+      },
+      {
+        "feature": "support_tickets_90d",
+        "label": "Support tickets (90 days)",
+        "actual": 0,
+        "reference": 1.0,
+        "delta": -0.003827134754555553
+      },
+      {
+        "feature": "discount_used",
+        "label": "Discount used",
+        "actual": "yes",
+        "reference": "no",
+        "delta": 0.003727442682056492
+      },
+      {
+        "feature": "avg_session_min",
+        "label": "Average session duration",
+        "actual": 30.1,
+        "reference": 18.4,
+        "delta": -0.0011723899251151124
+      },
+      {
+        "feature": "plan",
+        "label": "Subscription plan",
+        "actual": "Premium",
+        "reference": "Basic",
+        "delta": -0.0008762042861114039
+      },
+      {
+        "feature": "region",
+        "label": "Region",
+        "actual": "North",
+        "reference": "North",
+        "delta": 0.0
+      },
+      {
+        "feature": "autopay",
+        "label": "Autopay",
+        "actual": "yes",
+        "reference": "yes",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "case": "Borderline score",
+    "customer_id": "PL0158",
+    "actual_churn": 0,
+    "risk": 0.49929490616312633,
+    "prediction": 0,
+    "action": "Offer a short, voluntary check-in to understand satisfaction or engagement before deciding on outreach.",
+    "features": {
+      "monthly_fee_inr": 249,
+      "tenure_months": 10,
+      "books_read_last_30d": 4,
+      "avg_session_min": 32.5,
+      "support_tickets_90d": 0,
+      "app_rating": 4.0,
+      "days_since_last_login": 8,
+      "region": "East",
+      "plan": "Standard",
+      "autopay": "no",
+      "discount_used": "yes"
+    },
+    "effects": [
+      {
+        "feature": "autopay",
+        "label": "Autopay",
+        "actual": "no",
+        "reference": "yes",
+        "delta": 0.18073246990785669
+      },
+      {
+        "feature": "plan",
+        "label": "Subscription plan",
+        "actual": "Standard",
+        "reference": "Basic",
+        "delta": 0.04500695004454153
+      },
+      {
+        "feature": "books_read_last_30d",
+        "label": "Books read (30 days)",
+        "actual": 4,
+        "reference": 3.0,
+        "delta": -0.04050306395826597
+      },
+      {
+        "feature": "days_since_last_login",
+        "label": "Days since last login",
+        "actual": 8,
+        "reference": 6.0,
+        "delta": 0.02903491323741403
+      },
+      {
+        "feature": "discount_used",
+        "label": "Discount used",
+        "actual": "yes",
+        "reference": "no",
+        "delta": 0.025619429688468698
+      },
+      {
+        "feature": "support_tickets_90d",
+        "label": "Support tickets (90 days)",
+        "actual": 0,
+        "reference": 1.0,
+        "delta": -0.02401230296662049
+      },
+      {
+        "feature": "region",
+        "label": "Region",
+        "actual": "East",
+        "reference": "North",
+        "delta": -0.019281408267719624
+      },
+      {
+        "feature": "avg_session_min",
+        "label": "Average session duration",
+        "actual": 32.5,
+        "reference": 18.4,
+        "delta": -0.009144496701075977
+      },
+      {
+        "feature": "tenure_months",
+        "label": "Subscription tenure",
+        "actual": 10,
+        "reference": 11.0,
+        "delta": 0.00822761908477282
+      },
+      {
+        "feature": "monthly_fee_inr",
+        "label": "Monthly fee",
+        "actual": 249,
+        "reference": 249.0,
+        "delta": 0.0
+      },
+      {
+        "feature": "app_rating",
+        "label": "App rating",
+        "actual": 4.0,
+        "reference": 4.0,
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "case": "High score",
+    "customer_id": "PL0492",
+    "actual_churn": 1,
+    "risk": 0.9560249522160655,
+    "prediction": 1,
+    "action": "Prioritize a human-reviewed support check-in; ask about reading barriers and service issues.",
+    "features": {
+      "monthly_fee_inr": 149,
+      "tenure_months": 6,
+      "books_read_last_30d": 1,
+      "avg_session_min": 14.7,
+      "support_tickets_90d": 2,
+      "app_rating": 1.0,
+      "days_since_last_login": 32,
+      "region": "West",
+      "plan": "Basic",
+      "autopay": "yes",
+      "discount_used": "no"
+    },
+    "effects": [
+      {
+        "feature": "app_rating",
+        "label": "App rating",
+        "actual": 1.0,
+        "reference": 4.0,
+        "delta": 0.21656751516384176
+      },
+      {
+        "feature": "days_since_last_login",
+        "label": "Days since last login",
+        "actual": 32,
+        "reference": 6.0,
+        "delta": 0.1285953833306549
+      },
+      {
+        "feature": "books_read_last_30d",
+        "label": "Books read (30 days)",
+        "actual": 1,
+        "reference": 3.0,
+        "delta": 0.015860089447476855
+      },
+      {
+        "feature": "region",
+        "label": "Region",
+        "actual": "West",
+        "reference": "North",
+        "delta": -0.011440627513287449
+      },
+      {
+        "feature": "tenure_months",
+        "label": "Subscription tenure",
+        "actual": 6,
+        "reference": 11.0,
+        "delta": 0.007461961831926822
+      },
+      {
+        "feature": "support_tickets_90d",
+        "label": "Support tickets (90 days)",
+        "actual": 2,
+        "reference": 1.0,
+        "delta": 0.004222708855069923
+      },
+      {
+        "feature": "monthly_fee_inr",
+        "label": "Monthly fee",
+        "actual": 149,
+        "reference": 249.0,
+        "delta": 0.003048862848129219
+      },
+      {
+        "feature": "avg_session_min",
+        "label": "Average session duration",
+        "actual": 14.7,
+        "reference": 18.4,
+        "delta": 0.00040533864210667847
+      },
+      {
+        "feature": "plan",
+        "label": "Subscription plan",
+        "actual": "Basic",
+        "reference": "Basic",
+        "delta": 0.0
+      },
+      {
+        "feature": "autopay",
+        "label": "Autopay",
+        "actual": "yes",
+        "reference": "yes",
+        "delta": 0.0
+      },
+      {
+        "feature": "discount_used",
+        "label": "Discount used",
+        "actual": "no",
+        "reference": "no",
+        "delta": 0.0
+      }
+    ]
+  }
+]
