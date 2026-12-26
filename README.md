@@ -2,6 +2,8 @@
 
 AI & Machine Learning Internship portfolio by **Boddapati Venkata Sumanth**. This repository brings together a complete customer churn analysis workflow using the original fictional PageLeaf subscription dataset.
 
+[**Open ChurnIQ Live Dashboard**](https://churniq-edvyro.vercel.app/) · [Website source](ChurnIQ/)
+
 ## Internship Projects
 
 | Task | Project | Status |
@@ -9,8 +11,8 @@ AI & Machine Learning Internship portfolio by **Boddapati Venkata Sumanth**. Thi
 | 02 | [Churn Data Exploration and Baseline Model](Churn%20Data%20Exploration%20and%20Baseline%20Model/) | Completed and uploaded |
 | 03 | [Model Comparison and Tuning](Model%20Comparison%20and%20Tuning/) | Completed and uploaded |
 | 04 | [Explainability and Fairness Check](Explainability%20and%20Fairness%20Check/) | Completed and uploaded |
-| 05 | [Deployed Prediction Demo Capstone](Deployed%20Prediction%20Demo%20Capstone/) | Project completed; hosting pending |
-| Dashboard | [ChurnIQ unified dashboard](ChurnIQ/) | Website source ready; Vercel deployment pending |
+| 05 | [Deployed Prediction Demo Capstone](Deployed%20Prediction%20Demo%20Capstone/) | Vercel demo live; official-host validation pending |
+| Dashboard | [ChurnIQ unified dashboard](ChurnIQ/) | [Live on Vercel](https://churniq-edvyro.vercel.app/) |
 
 ## Project Overview
 
@@ -20,7 +22,7 @@ The second project compares three classifiers across 42 configurations with five
 
 The third project audits the fitted model using global permutation importance, individual low/borderline/high score explanations, and region- and plan-level recall and false-positive rates. App rating is the top global signal; group disparities and small sample sizes motivate further independent validation. The completed official fairness workbook is included.
 
-The fourth project packages the selected fitted pipeline into a validated prediction application, with a unified browser dashboard and standalone Streamlit implementation. All four project folders are included. A verified deployment link will be added once hosting succeeds; the official pack lists Streamlit Community Cloud, Hugging Face Spaces or Render.
+The fourth project packages the selected fitted pipeline into a validated prediction application, with a unified browser dashboard and standalone Streamlit implementation. All four project folders are included. The unified [ChurnIQ dashboard](https://churniq-edvyro.vercel.app/) is deployed on Vercel and its live risk simulator was tested successfully. The official pack lists Streamlit Community Cloud, Hugging Face Spaces or Render; separate deployment of the included Streamlit implementation on an approved host remains pending.
 
 ## Technologies
 
@@ -39,6 +41,7 @@ Python • Pandas • NumPy • Scikit-learn • Matplotlib • Jupyter Notebook
 - [Completed fairness workbook](Explainability%20and%20Fairness%20Check/outputs/fairness_check_completed.xlsx)
 - [Fourth project: complete documentation](Deployed%20Prediction%20Demo%20Capstone/README.md)
 - [Prediction capstone notebook](Deployed%20Prediction%20Demo%20Capstone/notebooks/05_deployment_capstone.ipynb)
+- [ChurnIQ live dashboard](https://churniq-edvyro.vercel.app/)
 - [ChurnIQ website source](ChurnIQ/)
 - [Deployment guide](Deployed%20Prediction%20Demo%20Capstone/docs/DEPLOYMENT.md)
 

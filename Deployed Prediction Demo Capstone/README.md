@@ -74,7 +74,7 @@ The results are based on the same 160 holdout customers used in the preceding pr
 | `outputs/` | Reused analytical reports, figures and test results |
 | `tests/` | Six Python prediction and reproducibility tests |
 | [Deployment guide](docs/DEPLOYMENT.md) | Local and hosting instructions |
-| [ChurnIQ dashboard](../ChurnIQ/) | Vercel-ready responsive portfolio website |
+| [ChurnIQ dashboard](../ChurnIQ/) | Responsive portfolio website, [live on Vercel](https://churniq-edvyro.vercel.app/) |
 | `requirements.txt` | Required Python dependencies |
 
 ## Installation & Execution
@@ -92,7 +92,7 @@ The Streamlit interface loads the saved pipeline. To regenerate the analyses and
 
 ## Deployment & Validation
 
-- **Vercel portfolio website:** source in the sibling ChurnIQ folder. Live deployment status is recorded in the main README.
+- **Vercel portfolio website:** [ChurnIQ live dashboard](https://churniq-edvyro.vercel.app/) is deployed and the live prediction simulator was tested successfully (high-score preset: 95.6%). Source is in the sibling ChurnIQ folder.
 - **Official Streamlit submission:** the pack lists Streamlit Community Cloud, Hugging Face Spaces and Render; the complete Streamlit app is included. Confirm whether Vercel-only deployment is accepted by the evaluator.
 - Python prediction tests and numerical browser parity have passed locally. Streamlit is not installed in the current testing runtime, so full Streamlit UI validation and approved-host deployment remain pending.
 
