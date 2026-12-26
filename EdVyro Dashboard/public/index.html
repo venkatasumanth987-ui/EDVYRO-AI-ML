@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="ChurnIQ customer retention intelligence dashboard for the EdVyro AI and Machine Learning internship."><title>ChurnIQ — Retention Intelligence</title><link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<div class="shell" id="shell">
+ <aside class="sidebar" id="sidebar">
+   <div class="brand"><span class="brand-mark"><i></i><i></i><i></i></span><div><strong>ChurnIQ<span class="brand-period">.</span></strong><small>RETENTION INTELLIGENCE</small></div></div>
+   <div class="workspace"><div class="workspace-avatar">P</div><div><strong>PageLeaf</strong><small>AI &amp; ML Internship</small></div></div>
+   <nav aria-label="Dashboard navigation">
+    <div class="nav-label">WORKSPACE</div>
+    <button data-page="overview" class="nav-item selected"><span class="nav-icon">▦</span>Overview</button>
+    <div class="nav-label">TASK 02 · EXPLORE</div>
+    <button data-page="dataset" class="nav-item"><span class="nav-icon">▤</span>Customer Explorer</button>
+    <button data-page="baseline" class="nav-item"><span class="nav-icon">◫</span>EDA &amp; Baseline</button>
+    <div class="nav-label">TASK 03 · OPTIMIZE</div>
+    <button data-page="models" class="nav-item"><span class="nav-icon">◉</span>Model Comparison</button>
+    <div class="nav-label">TASK 04 · UNDERSTAND</div>
+    <button data-page="explain" class="nav-item"><span class="nav-icon">✳</span>Explainable AI</button>
+    <button data-page="fairness" class="nav-item"><span class="nav-icon">≋</span>Fairness Audit</button>
+    <div class="nav-label">TASK 05 · PREDICT</div>
+    <button data-page="predict" class="nav-item"><span class="nav-icon">⌁</span>Risk Simulator</button>
+    <div class="nav-label">PROJECT</div>
+    <button data-page="resources" class="nav-item"><span class="nav-icon">▧</span>Reports &amp; Files</button>
+   </nav>
+   <div class="sidebar-foot"><span class="status-dot"></span><div><strong>Model ready</strong><small>Logistic Regression</small></div></div>
+ </aside>
+ <div id="scrim" class="scrim"></div>
+ <div class="body" id="body">
+  <header class="topbar"><div class="top-left"><button id="menu" class="icon-btn" aria-label="Toggle sidebar" aria-expanded="true">☰</button><span class="breadcrumb">ChurnIQ <span>/</span> <strong id="crumb">Overview</strong></span></div><div class="top-right"><span class="dataset-chip"><span class="status-dot"></span>Original dataset</span><button id="theme" class="icon-btn" aria-label="Switch color theme" title="Switch color theme">◐</button><button class="primary compact" data-page="predict">New prediction</button></div></header>
+  <main id="content" tabindex="-1"></main>
+  <footer>ChurnIQ · EdVyro AI &amp; ML Internship <span>Fictional PageLeaf dataset · Educational prototype</span></footer>
+ </div>
+</div>
+<script src="assets/data.js"></script><script src="assets/model.js"></script><script src="assets/app.js"></script>
+</body></html>
