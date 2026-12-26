@@ -1,0 +1,13 @@
+{
+  "monthly_fee_inr": 249.0,
+  "tenure_months": 11.0,
+  "books_read_last_30d": 3.0,
+  "avg_session_min": 18.4,
+  "support_tickets_90d": 1.0,
+  "app_rating": 4.0,
+  "days_since_last_login": 6.0,
+  "region": "North",
+  "plan": "Basic",
+  "autopay": "yes",
+  "discount_used": "no"
+}

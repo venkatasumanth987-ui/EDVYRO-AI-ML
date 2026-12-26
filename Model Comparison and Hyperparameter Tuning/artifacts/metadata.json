@@ -1,0 +1,25 @@
+{
+  "model": "Logistic Regression",
+  "selection_metric": "mean 5-fold training CV F1",
+  "threshold": 0.5,
+  "best_parameters": {
+    "model__C": 0.1,
+    "model__class_weight": "balanced"
+  },
+  "python": "3.12.16",
+  "scikit_learn": "1.8.0",
+  "training_rows": 640,
+  "test_rows": 160,
+  "data_source": "EdVyro fictional PageLeaf practice data",
+  "metrics": {
+    "accuracy": 0.70625,
+    "precision": 0.5151515151515151,
+    "recall": 0.6938775510204082,
+    "f1": 0.591304347826087,
+    "roc_auc": 0.7865416436845009,
+    "tn": 79,
+    "fp": 32,
+    "fn": 15,
+    "tp": 34
+  }
+}
