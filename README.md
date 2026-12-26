@@ -26,11 +26,11 @@ A subscription business needs more than a list of customers who left. It needs t
 
 **[Explainability and Fairness Check](./Explainability%20and%20Fairness%20Check/)** · Use permutation importance and three individual prediction examples to understand model behaviour. App rating was the strongest global signal (mean ROC-AUC reduction of 0.0789); observed churn was 42.63% for ratings 1–3 versus 16.99% for ratings 4–5. These are associations, not causal effects.
 
-[![Explainability dashboard with global permutation feature importance and top five model signals](./docs/readme/explainability.jpg)](https://churniq-edvyro.vercel.app/#explain)
+[Open the explainability dashboard](https://churniq-edvyro.vercel.app/#explain).
 
 Check recall and false-positive rates across four regions and three plans. The maximum recall gaps were 29.52 percentage points across regions and 25.00 across plans. Small group sample sizes mean these are audit signals, not proof of discrimination or fairness. [Review the completed fairness workbook](./Explainability%20and%20Fairness%20Check/outputs/fairness_check_completed.xlsx).
 
-[![Fairness audit comparing recall and false-positive rates for seven groups](./docs/readme/fairness.jpg)](https://churniq-edvyro.vercel.app/#fairness)
+[Open the fairness audit](https://churniq-edvyro.vercel.app/#fairness).
 
 ### 3. Deploy an interactive prediction demo
 
